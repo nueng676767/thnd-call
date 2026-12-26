@@ -1,0 +1,4 @@
+{"rules":{
+".read":"auth != null && (auth.token.email === 'th@thnd.app' || auth.token.email === 'nd@thnd.app')",
+".write":"auth != null && (auth.token.email === 'th@thnd.app' || auth.token.email === 'nd@thnd.app')"
+}}

@@ -1,0 +1,23 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TH ND</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;height:100dvh;background:#0f2e3a;color:#eef7f4;font:16px/1.5 Sarabun,Tahoma,sans-serif}
+section{display:flex;flex-direction:column;height:100%;padding:16px;gap:10px}[hidden]{display:none!important}
+input,button{font:inherit;border:0;border-radius:12px;padding:12px}input{background:#fff;color:#0f2e3a;min-width:0}
+button{background:#5fe0b0;color:#0f2e3a;font-weight:700}.red{background:#ff7a6b}
+header{display:flex;align-items:center;gap:10px}header div{flex:1}#log{flex:1;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.m{max-width:80%;padding:8px 12px;border-radius:14px;background:#1d4757;align-self:flex-start;white-space:pre-wrap;overflow-wrap:anywhere}
+.me{align-self:flex-end;background:#5fe0b0;color:#0f2e3a}.row{display:flex;gap:8px}.row input{flex:1}
+#bar{background:#1d4757;border-radius:14px;padding:12px;align-items:center}#bar span{flex:1}
+#login{justify-content:center;max-width:340px;margin:auto}h1{margin:0;font-size:40px}
+</style></head><body>
+<section id="login"><h1>TH ⇄ ND</h1><input id="user" placeholder="ชื่อบัญชี (TH หรือ ND)"><input id="pass" type="password" placeholder="รหัสผ่าน"><button id="go">เข้าสู่ระบบ</button><div id="err"></div></section>
+<section id="main" hidden>
+<header><div><b id="peer"></b><br><small id="status">กำลังตรวจสอบ</small></div><button id="call">โทร</button><button id="out">ออก</button></header>
+<div class="row" id="bar" hidden><span id="ctext"></span><button id="accept">รับสาย</button><button id="end" class="red">วางสาย</button></div>
+<div id="log"></div>
+<div class="row"><input id="msg" placeholder="พิมพ์ข้อความ"><button id="send">ส่ง</button></div>
+</section><audio id="audio" autoplay></audio>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
